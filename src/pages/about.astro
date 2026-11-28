@@ -1,0 +1,57 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { Image } from 'astro:assets';
+
+import notFound from '../assets/404.jpg';
+import logo from '../assets/gola-planina-purple.png';
+---
+
+<Layout title="Гола Планина / Мртов Коњ поддржувачиNaked Mountain /  Dead Horse supporters" bgImage={notFound}>
+    <div class="mt-16 flex flex-row items-start justify-between gap-8 text-white text-xl mb-16">
+        <div class="w-[40%] text-left flex flex-col justify-between gap-8">
+            <div class="">
+                Мртов Коњ (МК) е вистински самостојна издавачка куќа од Македонија,
+                создадена од страна на
+                <br />
+                <a class="cursor-pointer inline text-black rounded-full px-2 py-0" style="background-color: #E3B0FB;">Гола Планина Колектив.</a>
+                <br />
+                Ова е само отслик на едно движење што се случува на сцената во
+                регионот. Гола Планина е колектив кој се залага за помош и промоција на идни,
+                нови, и тие со млад дух, оние кои сè уште ја имаат желбата вистински да
+                се изразат без некој да има барања од нивната креативна состојба.
+                Поддржете ја новата независна сцена и уживајте!
+            </div>
+            
+        </div>
+        <div class="w-[40%] text-right flex flex-col justify-between gap-8">
+            <div class="">
+                "Dead Horse" (MK) is a truly independent publishing house from Macedonia,
+                created by
+                <br />
+                <a class="cursor-pointer inline text-black rounded-full px-2 py-0" style="background-color: #E3B0FB;">Gola Planina Collective.</a>
+                <br />
+                This is just a reflection of a movement happening in the region.
+                Gola Planina is a collective that advocates for support and promotion of future, new, 
+                and those with a youthful spirit, who still have the desire to truly express themselves
+                without any demands ontheir creative state.Support the new independent scene and enjoy!
+            </div>
+        </div>
+    </div>
+    <div class="w-full flex flex-row items-start justify-between text-white text-xl">
+        <div class="text-left">
+            Contact:<br /><br />
+            Email:<br />
+            Facebook:<br />
+            Instagram:<br />
+            Twitter:<br />
+        </div>
+        <Image src={logo} alt="ГОЛА ПЛНИНА / NAKED MOUNTAIN" class="w-96 -translate-y-32 float-center" />
+        <div class="text-right">
+            Streaming:<br /><br />
+            Bandcamp:<br />
+            Spotify:<br />
+            Youtube:<br />
+            Apple Music:<br />
+        </div>
+    </div>
+</Layout>
